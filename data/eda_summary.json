@@ -1,0 +1,26 @@
+{
+  "dataset_name": "archive_1_12kelas",
+  "dataset_dir": "D:\\UAS\\archive (1)\\garbage_classification",
+  "num_classes": 12,
+  "total_images": 15515,
+  "corrupt_images": 0,
+  "class_counts": {
+    "battery": 945,
+    "biological": 985,
+    "brown-glass": 607,
+    "cardboard": 891,
+    "clothes": 5325,
+    "green-glass": 629,
+    "metal": 769,
+    "paper": 1050,
+    "plastic": 865,
+    "shoes": 1977,
+    "trash": 697,
+    "white-glass": 775
+  },
+  "split_counts": {
+    "train": 10860,
+    "test": 2328,
+    "val": 2327
+  }
+}

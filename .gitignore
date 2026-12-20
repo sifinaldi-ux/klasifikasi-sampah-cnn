@@ -1,0 +1,10 @@
+# Virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+cache/
+*.pt
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db

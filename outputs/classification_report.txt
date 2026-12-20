@@ -1,0 +1,27 @@
+LAPORAN KLASIFIKASI - TEST SET
+=======================================================
+              precision    recall  f1-score   support
+
+     battery     0.9658    0.9930    0.9792       142
+  biological     0.9932    0.9797    0.9864       148
+ brown-glass     0.9677    0.9890    0.9783        91
+   cardboard     0.9701    0.9701    0.9701       134
+     clothes     0.9962    0.9787    0.9874       799
+ green-glass     0.9474    0.9574    0.9524        94
+       metal     0.9633    0.9130    0.9375       115
+       paper     0.9375    0.9494    0.9434       158
+     plastic     0.8702    0.8769    0.8736       130
+       shoes     0.9544    0.9865    0.9702       297
+       trash     0.9709    0.9615    0.9662       104
+ white-glass     0.8992    0.9224    0.9106       116
+
+    accuracy                         0.9652      2328
+   macro avg     0.9530    0.9565    0.9546      2328
+weighted avg     0.9656    0.9652    0.9653      2328
+
+=======================================================
+Test Accuracy       : 96.52%
+Macro F1-Score      : 0.9546
+Weighted F1-Score   : 0.9653
+Total Kesalahan     : 81 / 2328
+Rata-rata Inferensi : 23.35 ms / citra (CPU)
